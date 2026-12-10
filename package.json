@@ -34,12 +34,12 @@
 	],
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/Jacob-Valor/rspress-plugin-obsidian-wikilink.git"
+		"url": "git+https://github.com/rspress-obsidian/rspress-plugin-obsidian-wikilink.git"
 	},
 	"bugs": {
-		"url": "https://github.com/Jacob-Valor/rspress-plugin-obsidian-wikilink/issues"
+		"url": "https://github.com/rspress-obsidian/rspress-plugin-obsidian-wikilink/issues"
 	},
-	"homepage": "https://github.com/Jacob-Valor/rspress-plugin-obsidian-wikilink#readme",
+	"homepage": "https://github.com/rspress-obsidian/rspress-plugin-obsidian-wikilink#readme",
 	"publishConfig": {
 		"access": "public",
 		"registry": "https://registry.npmjs.org/",

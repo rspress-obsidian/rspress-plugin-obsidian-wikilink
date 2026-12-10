@@ -1,8 +1,11 @@
 # rspress-plugin-obsidian-wikilink
 
-[![npm version](https://img.shields.io/npm/v/rspress-plugin-obsidian-wikilink?logo=npm)](https://www.npmjs.com/package/rspress-plugin-obsidian-wikilink)
-[![npm downloads](https://img.shields.io/npm/dm/rspress-plugin-obsidian-wikilink)](https://www.npmjs.com/package/rspress-plugin-obsidian-wikilink)
-[![license](https://img.shields.io/github/license/Jacob-Valor/rspress-plugin-obsidian-wikilink)](./LICENSE)
+> [!IMPORTANT]
+> **This plugin has been merged into [rspress-plugin-obsidian](https://github.com/rspress-obsidian/rspress-plugin-obsidian)** and this
+> repository is no longer developed. This package was not published to npm, and
+> the replacement is not published yet either.
+
+[![license](https://img.shields.io/github/license/rspress-obsidian/rspress-plugin-obsidian-wikilink)](./LICENSE)
 [![CI](https://img.shields.io/github/actions/workflow/status/Jacob-Valor/rspress-plugin-obsidian-wikilink/ci.yml?branch=main&logo=github)](https://github.com/Jacob-Valor/rspress-plugin-obsidian-wikilink/actions)
 [![last commit](https://img.shields.io/github/last-commit/Jacob-Valor/rspress-plugin-obsidian-wikilink?logo=git)](https://github.com/Jacob-Valor/rspress-plugin-obsidian-wikilink/commits/main)
 [![Bun](https://img.shields.io/badge/Bun-000?logo=bun&logoColor=white)](https://bun.sh)
